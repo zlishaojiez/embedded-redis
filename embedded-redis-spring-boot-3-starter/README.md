@@ -20,7 +20,7 @@ The project can start embedded redis server automatically when you use Redisson 
  <dependency>
      <groupId>io.github.zlishaojiez</groupId>
      <artifactId>embedded-redis-spring-boot-3-starter</artifactId>
-     <version>0.0.1</version>
+     <version>0.0.2</version>
  </dependency>
 ```
 

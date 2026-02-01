@@ -5,7 +5,7 @@
 
     <groupId>io.github.zlishaojiez</groupId>
     <artifactId>embedded-redis-spring-boot-3-starter</artifactId>
-    <version>0.0.1</version>
+    <version>0.0.2</version>
     <name>embedded-redis-spring-boot-3-starter</name>
     <description>Embedded Redis for Spring Boot 3 UT</description>
 
@@ -148,9 +148,6 @@
                     <includeTestSourceDirectory>true</includeTestSourceDirectory>
                     <failOnViolation>true</failOnViolation>
                     <logViolationsToConsole>true</logViolationsToConsole>
-                    <excludes>
-                        io/github/zlishaojiez/i18n/spring/boot3/I18nSpringBoot3Application.java
-                    </excludes>
                 </configuration>
                 <executions>
                     <execution>

@@ -20,7 +20,7 @@ The project can start embedded redis server automatically when you use Redisson 
  <dependency>
      <groupId>io.github.zlishaojiez</groupId>
      <artifactId>embedded-redis-spring-boot-3-starter</artifactId>
-     <version>0.0.2</version>
+     <version>0.0.3</version>
  </dependency>
 ```
 
@@ -39,3 +39,6 @@ Integragtion with SpringBootTest
         // your test code
       }
        ```
+
+### Troubleshooting
+If you encounter issues with the embedded Redis server not starting, you can have a look at the [SSL/TLS Troubleshooting](https://github.com/codemonstur/embedded-redis?tab=readme-ov-file#ssltls-troubleshooting)

@@ -5,7 +5,7 @@
 
     <groupId>io.github.zlishaojiez</groupId>
     <artifactId>embedded-redis-spring-boot-3-starter</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.3</version>
     <name>embedded-redis-spring-boot-3-starter</name>
     <description>Embedded Redis for Spring Boot 3 UT</description>
 

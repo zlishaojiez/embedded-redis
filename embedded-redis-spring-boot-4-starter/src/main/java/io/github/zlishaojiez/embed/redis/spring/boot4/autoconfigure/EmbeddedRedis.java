@@ -28,8 +28,8 @@ public final class EmbeddedRedis {
 
     private static Map<OsArchitecture, String> getEmbeddedRedisBinaries() {
         final Map<OsArchitecture, String> map = ExecutableProvider.newProvidedVersionsMap();
-        map.put(OsArchitecture.UNIX_x86, "/redis-server-2.8.19-32");
-        map.put(OsArchitecture.UNIX_x86_64, "/redis-server-2.8.19");
+//        map.put(OsArchitecture.UNIX_x86, "/redis-server-2.8.19-32");
+//        map.put(OsArchitecture.UNIX_x86_64, "/redis-server-2.8.19");
         map.put(OsArchitecture.WINDOWS_x86, "/redis-server-2.8.19.exe");
         map.put(OsArchitecture.WINDOWS_x86_64, "/redis-server-2.8.19.exe");
 

@@ -5,7 +5,7 @@
 
     <groupId>io.github.zlishaojiez</groupId>
     <artifactId>embedded-redis-spring-boot-4-starter</artifactId>
-    <version>0.0.1</version>
+    <version>0.0.2</version>
     <name>embedded-redis-spring-boot-4-starter</name>
     <description>Embedded Redis for Spring Boot 4 UT</description>
 

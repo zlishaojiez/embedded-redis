@@ -5,7 +5,7 @@
 
     <groupId>io.github.zlishaojiez</groupId>
     <artifactId>embedded-redis-spring-boot-4-starter</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.3</version>
     <name>embedded-redis-spring-boot-4-starter</name>
     <description>Embedded Redis for Spring Boot 4 UT</description>
 
@@ -46,11 +46,11 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>17</java.version>
-        <springboot.version>4.0.2</springboot.version>
+        <springboot.version>4.2.0</springboot.version>
         <checkstyle.version>13.0.0</checkstyle.version>
-        <embedded-redis.version>1.4.3</embedded-redis.version>
-        <redisson.version>4.1.0</redisson.version>
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <embedded-redis.version>1.4.4</embedded-redis.version>
+        <redisson.version>4.8.0</redisson.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
         <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
